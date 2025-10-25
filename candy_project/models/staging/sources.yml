@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: candy_project
+    database: airbyte_db
+    schema: public
+    tables:
+      - name: candy_factories
+      - name: candy_products
+      - name: candy_sales
+      - name: candy_target
+      - name: uszips 
